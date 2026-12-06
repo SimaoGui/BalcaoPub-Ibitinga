@@ -1,0 +1,19 @@
+{
+  "name": "balcao-pub-cardapio",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test:unit": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "node --test --test-concurrency=1 tests/e2e/*.test.mjs",
+    "test": "npm run test:unit && npm run build && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@fontsource-variable/caveat": "^5.3.1",
+    "@fontsource-variable/libre-franklin": "^5.3.1",
+    "@fontsource/alfa-slab-one": "^5.3.1",
+    "@tailwindcss/cli": "^4.3.5",
+    "axe-core": "^4.14.1",
+    "tailwindcss": "^4.3.5"
+  }
+}

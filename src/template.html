@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-proto="{{PROTO}}" data-look="{{LOOK}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="{{COLOR_SCHEME}}">
+<meta name="theme-color" content="{{THEME_COLOR}}">
+<title>{{TITLE}}</title>
+<meta name="description" content="Cardápio do Balcão Pub em Ibitinga: burgers artesanais, porções, chopp e bebidas. Peça para entrega ou retirada no balcão.">
+<meta property="og:title" content="Balcão Pub · Burgers, porções e chopp | Ibitinga">
+<meta property="og:description" content="Veja o cardápio, monte seu lanche do seu jeito e peça para entrega ou retirada.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="robots" content="noindex">
+<style>{{FONT_FACES}}</style>
+<style>{{CSS}}</style>
+<style>{{THEME_CSS}}</style>
+</head>
+<body>
+<a class="skip-link" href="#cardapio">Pular para o cardápio</a>
+
+<svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;overflow:hidden">
+  <defs>
+    <linearGradient id="g-beer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--pic-beer)"/><stop offset="1" style="stop-color:var(--pic-beer-deep)"/></linearGradient>
+    <linearGradient id="g-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--pic-wood-top)"/><stop offset="1" style="stop-color:var(--pic-wood)"/></linearGradient>
+    <radialGradient id="g-glow"><stop offset="0" style="stop-color:var(--pic-glow);stop-opacity:.42"/><stop offset="1" style="stop-color:var(--pic-glow);stop-opacity:0"/></radialGradient>
+    <linearGradient id="g-fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".2" stop-color="#fff" stop-opacity="1"/></linearGradient>
+    <pattern id="p-brick" width="80" height="32" patternUnits="userSpaceOnUse"><rect width="80" height="32" style="fill:var(--pic-wall-2)"/><path d="M0 1.5H80M0 17.5H80M1.5 0V16M41.5 16V32" style="stroke:var(--pic-mortar)" stroke-width="3" fill="none"/></pattern>
+    <pattern id="p-tile" width="48" height="24" patternUnits="userSpaceOnUse"><rect width="48" height="24" style="fill:var(--pic-wall-2)"/><path d="M0 .75H48M0 12.75H48M.75 0V12M24.75 12V24" style="stroke:var(--pic-mortar)" stroke-width="1.5" fill="none"/></pattern>
+  </defs>
+  <symbol id="art-burger" viewBox="0 0 200 150">
+    <ellipse cx="100" cy="144" rx="92" ry="6" fill="#000" opacity=".3"/>
+    <rect x="8" y="128" width="184" height="14" rx="5" style="fill:var(--pic-board)"/>
+    <rect x="25" y="104" width="150" height="26" rx="11" style="fill:var(--pic-bun)"/>
+    <rect x="17" y="82" width="166" height="26" rx="13" style="fill:var(--pic-patty)"/>
+    <path d="M17 84h166v8l-12 16-10-16h-38l-9 20-9-20h-56l-10 13-10-13H17z" style="fill:var(--pic-cheese)"/>
+    <rect x="24" y="72" width="152" height="12" rx="6" style="fill:var(--pic-tomato)"/>
+    <path d="M18 74c10-10 18 6 28-4s18 6 28-4 18 6 28-4 18 6 28-4 18 6 28-4 18 6 26 0v8H18z" style="fill:var(--pic-lettuce)"/>
+    <path d="M22 72c0-44 34-66 78-66s78 22 78 66z" style="fill:var(--pic-bun)"/>
+    <path d="M48 42c10-18 30-27 52-27" style="stroke:var(--pic-bun-hi)" stroke-width="8" stroke-linecap="round" fill="none" opacity=".85"/>
+    <g style="fill:var(--pic-foam)"><ellipse cx="72" cy="34" rx="4" ry="2.2" transform="rotate(-20 72 34)"/><ellipse cx="98" cy="25" rx="4" ry="2.2"/><ellipse cx="124" cy="32" rx="4" ry="2.2" transform="rotate(18 124 32)"/><ellipse cx="86" cy="50" rx="4" ry="2.2" transform="rotate(10 86 50)"/><ellipse cx="114" cy="48" rx="4" ry="2.2" transform="rotate(-12 114 48)"/><ellipse cx="142" cy="50" rx="4" ry="2.2" transform="rotate(25 142 50)"/><ellipse cx="58" cy="56" rx="4" ry="2.2" transform="rotate(-30 58 56)"/></g>
+  </symbol>
+  <symbol id="art-mug" viewBox="0 0 170 170">
+    <ellipse cx="78" cy="165" rx="66" ry="5" fill="#000" opacity=".3"/>
+    <path d="M122 54h14a22 22 0 0 1 22 22v40a22 22 0 0 1-22 22h-14" fill="none" style="stroke:var(--pic-glass)" stroke-width="12" opacity=".45"/>
+    <rect x="18" y="30" width="108" height="134" rx="12" style="fill:var(--pic-glass)" opacity=".22"/>
+    <rect x="26" y="48" width="92" height="108" rx="7" fill="url(#g-beer)"/>
+    <g style="fill:var(--pic-foam)" opacity=".55"><circle cx="44" cy="120" r="3"/><circle cx="62" cy="96" r="2.5"/><circle cx="90" cy="132" r="3"/><circle cx="100" cy="84" r="2"/><circle cx="74" cy="142" r="2"/><circle cx="96" cy="108" r="2.2"/></g>
+    <rect x="36" y="60" width="8" height="86" rx="4" fill="#fff" opacity=".28"/>
+    <g style="fill:var(--pic-foam)"><circle cx="30" cy="44" r="16"/><circle cx="52" cy="35" r="18"/><circle cx="78" cy="33" r="19"/><circle cx="104" cy="37" r="17"/><circle cx="120" cy="47" r="11"/><rect x="18" y="40" width="108" height="16"/><path d="M106 52c0 12 7 15 7 23a6.5 6.5 0 0 1-13 0c0-7 2-11 2-23z"/></g>
+  </symbol>
+  <symbol id="art-fries" viewBox="0 0 120 150">
+    <ellipse cx="60" cy="145" rx="46" ry="5" fill="#000" opacity=".3"/>
+    <g style="fill:var(--pic-fries)"><rect x="22" y="30" width="11" height="80" rx="2" transform="rotate(-9 27 70)"/><rect x="37" y="16" width="11" height="92" rx="2" transform="rotate(-3 42 62)"/><rect x="52" y="8" width="11" height="98" rx="2" transform="rotate(2 57 57)"/><rect x="66" y="18" width="11" height="90" rx="2" transform="rotate(6 71 63)"/><rect x="80" y="28" width="11" height="80" rx="2" transform="rotate(11 85 68)"/><rect x="44" y="38" width="11" height="70" rx="2" transform="rotate(-13 49 73)"/><rect x="72" y="34" width="11" height="74" rx="2" transform="rotate(15 77 71)"/></g>
+    <path d="M12 70h96l-12 76H24z" style="fill:var(--pic-box)"/>
+    <path d="M15 88h90l-2.2 14H17.2z" style="fill:var(--pic-box-2)" opacity=".28"/>
+  </symbol>
+  <symbol id="art-bolinhas" viewBox="0 0 200 110">
+    <ellipse cx="100" cy="105" rx="92" ry="5" fill="#000" opacity=".3"/>
+    <rect x="6" y="88" width="188" height="14" rx="5" style="fill:var(--pic-board)"/>
+    <g style="fill:var(--pic-bun)"><circle cx="40" cy="70" r="20"/><circle cx="82" cy="67" r="22"/><circle cx="124" cy="68" r="21"/><circle cx="164" cy="70" r="19"/><circle cx="62" cy="40" r="19"/><circle cx="104" cy="38" r="20"/><circle cx="144" cy="42" r="18"/></g>
+    <g style="fill:var(--pic-bun-hi)" opacity=".75"><circle cx="33" cy="62" r="6"/><circle cx="75" cy="58" r="6.5"/><circle cx="117" cy="60" r="6"/><circle cx="157" cy="63" r="5.5"/><circle cx="55" cy="32" r="5.5"/><circle cx="97" cy="30" r="6"/><circle cx="138" cy="35" r="5"/></g>
+  </symbol>
+  <symbol id="art-panceta" viewBox="0 0 200 110">
+    <ellipse cx="100" cy="105" rx="92" ry="5" fill="#000" opacity=".3"/>
+    <rect x="6" y="88" width="188" height="14" rx="5" style="fill:var(--pic-board)"/>
+    <path d="M128 64h64a32 24 0 0 1-64 0z" style="fill:var(--pic-foam)"/>
+    <ellipse cx="160" cy="64" rx="30" ry="8" style="fill:var(--pic-lettuce)"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M16 78c12-10 24 6 36-4s24 6 36-4" style="stroke:var(--pic-tomato)" stroke-width="13"/>
+      <path d="M16 78c12-10 24 6 36-4s24 6 36-4" style="stroke:var(--pic-foam)" stroke-width="3" opacity=".7"/>
+      <path d="M22 56c12-10 24 6 36-4s24 6 36-4" style="stroke:var(--pic-bun)" stroke-width="13"/>
+      <path d="M22 56c12-10 24 6 36-4s24 6 36-4" style="stroke:var(--pic-foam)" stroke-width="3" opacity=".7"/>
+      <path d="M30 34c12-10 24 6 36-4s24 6 36-4" style="stroke:var(--pic-tomato)" stroke-width="13"/>
+      <path d="M30 34c12-10 24 6 36-4s24 6 36-4" style="stroke:var(--pic-foam)" stroke-width="3" opacity=".7"/>
+    </g>
+  </symbol>
+  <symbol id="art-bottle" viewBox="0 0 30 90"><path d="M11 0h8v18c0 4 8 8 8 16v52a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V34c0-8 8-12 8-16V0z" style="fill:var(--pic-bottle)"/><rect x="7" y="40" width="3" height="40" rx="1.5" style="fill:var(--pic-bottle-hi)"/></symbol>
+
+  <symbol id="i-bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13l-1 12.5h-11z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></g></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></g></symbol>
+  <symbol id="i-bike" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="5.5" cy="16.5" r="3"/><circle cx="18.5" cy="16.5" r="3"/><path d="M5.5 16.5 9 9h5l4.5 7.5M9 9 7.5 6H5.5M14 9l1.5-3h2"/></g></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10 5.5 5h13L20 10M4 10h16M5 10v9.5h14V10"/><path d="M10 19.5V15h4v4.5"/></g></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="3" y="6" width="18" height="12.5" rx="2"/><path d="M3 10.5h18M7 15h3"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11.2a6.5 6.5 0 0 1 13 0C18.5 15.4 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.3"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="m4 20 1.4-4.1A8 8 0 1 1 8.2 19z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/></g><circle cx="16.8" cy="7.2" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.8v.1"/></g></symbol>
+  <symbol id="i-edit" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5h4L19 9l-4-4L4.5 15.5z"/><path d="m13.5 6.5 4 4"/></g></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 7h14M10 7V5h4v2M7 7l1 13h8l1-13"/></g></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v5.5M12 16.4v.1"/></g></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-burger" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11c0-3.9 3.6-6.2 8-6.2s8 2.3 8 6.2z"/><path d="M3.5 14.2h17"/><path d="M5 17.2h14a2 2 0 0 1-2 2.3H7a2 2 0 0 1-2-2.3z"/></g></symbol>
+  <symbol id="i-sandwich" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M5 9.5a3.5 3.5 0 0 1 3-4.5h8a3.5 3.5 0 0 1 3 4.5V19H5z"/><path d="M5 13h14"/></g></symbol>
+  <symbol id="i-hotdog" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 13.5a3.5 3.5 0 0 0 3.5 3.5h10a3.5 3.5 0 0 0 3.5-3.5"/><path d="M5.5 10.5h13a1.75 1.75 0 0 1 0 3.5h-13a1.75 1.75 0 0 1 0-3.5z"/><path d="m8 12.2 1.3-.9 1.3.9 1.4-.9 1.3.9 1.3-.9 1.4.9"/></g></symbol>
+  <symbol id="i-fries" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 10.5h12l-1.6 9.5H7.6z"/><path d="M8.5 10.5 8 4.5M11.3 10.5V3.5M14.2 10.5l.4-6M16.6 10.5l1-4.5"/></g></symbol>
+  <symbol id="i-plate" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/></g></symbol>
+  <symbol id="i-beer" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8.5h10V19a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2z"/><path d="M15 10.5h2a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2h-2"/><path d="M5 8.5a2.5 2.5 0 0 1 2.2-3.3 3 3 0 0 1 5.4-.4A2.5 2.5 0 0 1 15 8.5"/><path d="M8.5 12v5.5M11.5 12v5.5"/></g></symbol>
+  <symbol id="i-soda" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 5h9l-.6 2.2v11.6l.6 2.2h-9l.6-2.2V7.2z"/><path d="M9.5 3h5M8.2 10.5h7.6"/></g></symbol>
+  <symbol id="i-dessert" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 18.5 2-8.5h8l2 8.5z"/><path d="M8 10c0-2.2 1.8-3.5 4-3.5s4 1.3 4 3.5M3.5 19h17"/></g></symbol>
+</svg>
+
+{{HEADER}}
+
+<div class="shell mx-auto max-w-[1240px] lg:px-6 lg:grid lg:grid-cols-[minmax(0,1fr)_22.5rem] lg:gap-8 lg:items-start">
+  <div class="min-w-0">
+    <main id="cardapio" tabindex="-1" class="outline-none">
+      <form role="search" class="px-4 lg:px-0 pt-5" id="search-form" aria-label="Buscar no cardápio">
+        <label for="search" class="sr-only">Buscar no cardápio</label>
+        <div class="relative">
+          <svg class="ico absolute left-3.5 top-1/2 -translate-y-1/2 text-muted pointer-events-none" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="search" name="q" type="search" class="field pl-11 pr-14 rounded-btn" placeholder="Buscar lanche, porção, bebida…" autocomplete="off" enterkeyhint="search" spellcheck="false">
+          <button type="button" id="search-clear" class="icon-btn plain absolute right-1 top-1/2 -translate-y-1/2" aria-label="Limpar busca" hidden><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+        </div>
+        <p id="search-status" class="sr-only" role="status" aria-live="polite"></p>
+      </form>
+
+      <nav id="cats" class="cats mt-3 border-b border-line" aria-label="Categorias do cardápio">
+        <div class="cats-scroll cats-fade" id="cats-list"></div>
+      </nav>
+
+      <section id="featured" class="pt-6" aria-labelledby="featured-title">
+{{FEATURED_HEAD}}
+        <ul class="rail" id="featured-list" aria-label="Destaques" tabindex="0"></ul>
+      </section>
+
+      <div id="menu-sections"></div>
+
+      <div id="search-empty" class="mx-4 lg:mx-0 my-8 p-6 card text-center" hidden>
+        <p class="display text-2xl" id="search-empty-title">Nada encontrado</p>
+        <p class="text-muted mt-2">Tente outra palavra, como “bacon”, “batata” ou “chopp”.</p>
+        <button type="button" class="btn btn-primary mt-4" id="search-empty-clear">Limpar busca e ver tudo</button>
+      </div>
+      <div id="toast" class="toast" data-show="false" role="status" aria-live="polite" aria-atomic="true"></div>
+    </main>
+
+    <footer class="px-4 lg:px-0 mt-10 pt-6 pb-8 border-t border-line text-sm text-muted">
+      <p class="display text-ink text-xl">Balcão Pub</p>
+      <p class="mt-1" data-footer="address"></p>
+      <p class="mt-1">CNPJ <span data-footer="cnpj"></span></p>
+      <p class="mt-3">Protótipo de cardápio digital. Horários, tempos, taxas e contatos são exemplos; pedidos feitos aqui são simulados e não chegam ao pub.</p>
+    </footer>
+  </div>
+
+  <aside id="bag-aside" class="hidden lg:block lg:sticky lg:top-4 lg:mt-5 card lg:max-h-[calc(100dvh-2rem)] lg:overflow-y-auto" aria-labelledby="bag-aside-title">
+    <div class="p-5">
+      <h2 id="bag-aside-title" class="display" style="font-size:var(--t-h2-size)">Sua sacola</h2>
+      <div data-bag-panel="aside" class="mt-2"></div>
+    </div>
+  </aside>
+</div>
+
+<aside class="bag-bar lg:hidden" id="bag-bar" aria-label="Resumo da sacola">
+  <button type="button" id="bag-bar-btn" class="bag-bar-btn" data-empty="true" aria-haspopup="dialog">
+    <svg class="ico" aria-hidden="true"><use href="#i-bag"/></svg>
+    <span class="bag-count" data-bag-count="0">0</span><span class="sr-only" data-bag-count-label> itens na sacola.</span>
+    <span class="flex-1" data-bag-label>Sua sacola está vazia</span>
+    <span class="price-text whitespace-nowrap" data-bag-total></span>
+  </button>
+</aside>
+
+<dialog id="item-dialog" class="sheet" aria-labelledby="item-title">
+  <form id="item-form" class="sheet-form" novalidate>
+    <div class="sheet-head">
+      <div class="thumb hidden min-[360px]:grid" id="item-thumb" aria-hidden="true"></div>
+      <div class="flex-1 min-w-0 pt-1">
+        <h2 id="item-title" class="display text-2xl"></h2>
+        <p class="price mt-0.5" id="item-base-price"></p>
+      </div>
+      <button type="button" class="icon-btn plain" id="item-close" aria-label="Fechar"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="sheet-body" id="item-body"></div>
+    <div class="sheet-foot">
+      <div class="stepper" role="group" aria-label="Quantidade">
+        <button type="button" class="icon-btn" id="item-qty-minus" aria-label="Diminuir quantidade"><svg class="ico" aria-hidden="true"><use href="#i-minus"/></svg></button>
+        <output id="item-qty-value" aria-live="polite">1</output>
+        <button type="button" class="icon-btn" id="item-qty-plus" aria-label="Aumentar quantidade"><svg class="ico" aria-hidden="true"><use href="#i-plus"/></svg></button>
+      </div>
+      <button type="submit" class="btn btn-primary flex-1" id="item-add">Adicionar</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="bag-dialog" class="sheet" aria-labelledby="bag-title">
+  <div class="sheet-head">
+    <h2 id="bag-title" class="display text-2xl flex-1 pt-1">Sua sacola</h2>
+    <button type="button" class="icon-btn plain" data-close aria-label="Fechar"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="sheet-body" data-bag-panel="dialog"></div>
+</dialog>
+
+<dialog id="checkout-dialog" class="sheet" aria-labelledby="checkout-title">
+  <div class="sheet-head">
+    <h2 id="checkout-title" class="display text-2xl flex-1 pt-1">Finalizar pedido</h2>
+    <button type="button" class="icon-btn plain" data-close aria-label="Fechar"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <form id="checkout-form" class="sheet-form" novalidate>
+    <div class="sheet-body space-y-5">
+      <p class="group-error" data-error-for="cart" hidden></p>
+      <fieldset class="group" id="co-mode" aria-describedby="err-mode">
+        <legend class="field-label">Como você quer receber?</legend>
+        <div class="seg">
+          <label class="opt"><input type="radio" name="mode" value="entrega" checked><span class="opt-label"><span class="block">Entrega</span><span class="block text-sm text-muted font-normal" data-info="delivery"></span></span></label>
+          <label class="opt"><input type="radio" name="mode" value="retirada"><span class="opt-label"><span class="block">Retirada no balcão</span><span class="block text-sm text-muted font-normal" data-info="pickup"></span></span></label>
+        </div>
+        <p class="field-error" id="err-mode" data-error-for="mode" hidden></p>
+      </fieldset>
+      <div>
+        <label class="field-label" for="co-name">Seu nome</label>
+        <input class="field" id="co-name" name="name" autocomplete="name" maxlength="60" aria-describedby="err-name" required>
+        <p class="field-error" id="err-name" data-error-for="name" hidden></p>
+      </div>
+      <div>
+        <label class="field-label" for="co-phone">WhatsApp com DDD</label>
+        <input class="field" id="co-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(16) 99123-4567" maxlength="16" aria-describedby="hint-phone err-phone" required>
+        <p class="text-sm text-muted mt-1" id="hint-phone">É por ele que você acompanha o pedido.</p>
+        <p class="field-error" id="err-phone" data-error-for="phone" hidden></p>
+      </div>
+      <div id="address-fields" class="space-y-5">
+        <div>
+          <label class="field-label" for="co-street">Rua e número</label>
+          <input class="field" id="co-street" name="street" autocomplete="address-line1" maxlength="120" aria-describedby="err-street">
+          <p class="field-error" id="err-street" data-error-for="street" hidden></p>
+        </div>
+        <div>
+          <label class="field-label" for="co-district">Bairro</label>
+          <input class="field" id="co-district" name="district" autocomplete="address-level3" maxlength="80" aria-describedby="err-district">
+          <p class="field-error" id="err-district" data-error-for="district" hidden></p>
+        </div>
+        <div>
+          <label class="field-label" for="co-reference">Complemento ou ponto de referência <span class="font-normal text-muted">(opcional)</span></label>
+          <input class="field" id="co-reference" name="reference" autocomplete="address-line2" maxlength="120">
+        </div>
+      </div>
+      <fieldset class="group" id="co-payment" aria-describedby="err-payment">
+        <legend class="field-label">Como você vai pagar?</legend>
+        <div class="seg" id="payment-options"></div>
+        <p class="field-error" id="err-payment" data-error-for="payment" hidden></p>
+      </fieldset>
+      <div id="change-field" hidden>
+        <label class="field-label" for="co-change">Troco para quanto? <span class="font-normal text-muted">(deixe em branco se não precisar)</span></label>
+        <input class="field" id="co-change" name="change" inputmode="decimal" autocomplete="off" placeholder="Ex.: 100" maxlength="12" aria-describedby="err-change">
+        <p class="field-error" id="err-change" data-error-for="change" hidden></p>
+      </div>
+      <div>
+        <label class="field-label" for="co-note">Alguma observação para o pedido? <span class="font-normal text-muted">(opcional)</span></label>
+        <textarea class="field" id="co-note" name="note" maxlength="140" rows="2" placeholder="Ex.: interfone quebrado, pode ligar"></textarea>
+      </div>
+      <div id="adult-field" hidden>
+        <label class="opt"><input type="checkbox" id="co-adult" name="adult" aria-describedby="err-adult"><span class="opt-label">Tenho 18 anos ou mais (seu pedido tem chopp)</span></label>
+        <p class="field-error" id="err-adult" data-error-for="adult" hidden></p>
+      </div>
+      <div class="card p-4" id="checkout-summary" aria-label="Resumo do pedido"></div>
+      <p class="group-error" data-error-for="minimum" hidden></p>
+    </div>
+    <div class="sheet-foot">
+      <button type="submit" class="btn btn-primary flex-1" id="co-submit">Enviar pedido</button>
+    </div>
+  </form>
+  <div id="confirmation" class="sheet-body" hidden>
+    <h3 class="display text-3xl" id="confirmation-title" tabindex="-1">Pedido montado!</h3>
+    <p class="mt-2">Código do pedido: <strong id="order-code" class="text-price"></strong></p>
+    <p class="mt-3 text-muted">Este é um protótipo: nada foi enviado ao pub. No cardápio de verdade, o pedido cai na hora para a cozinha e você recebe a confirmação e o link de acompanhamento no WhatsApp.</p>
+    <h4 class="font-bold mt-5 mb-2">Assim a cozinha recebe o seu pedido</h4>
+    <pre class="ticket" id="ticket"></pre>
+    <button type="button" class="btn btn-primary w-full mt-5" id="new-order">Voltar ao cardápio</button>
+  </div>
+</dialog>
+
+<dialog id="info-dialog" class="sheet" aria-labelledby="info-title">
+  <div class="sheet-head">
+    <h2 id="info-title" class="display text-2xl flex-1 pt-1">Horários, endereço e contato</h2>
+    <button type="button" class="icon-btn plain" data-close aria-label="Fechar"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <div class="sheet-body space-y-6" id="info-body"></div>
+</dialog>
+
+<script>{{DATA_JS}}</script>
+<script>{{CORE_JS}}</script>
+<script>{{APP_JS}}</script>
+</body>
+</html>
